@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tech Urban Blog</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body class="overflow-x-hidden bg-white font-[Poppins] text-black">
+
+    <header class="sticky top-0 z-50 border-gray-800 bg-black">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
+
+        <a href="index.html">
+            <img src="/public/Group_25-removebg-preview 1.png" alt="Tech Urban Logo" class="h-auto w-10 sm:w-12">
+        </a>
+
+        <ul class="hidden items-center gap-10 text-sm font-medium text-white md:flex">
+            <li>
+                <a href="index.html" class="transition duration-300 hover:text-blue-500">Home</a>
+            </li>
+
+            <li>
+                <a href="index.html#about" class="transition duration-300 hover:text-blue-500">About</a>
+            </li>
+
+            <li>
+                <a href="index.html#gallery" class="transition duration-300 hover:text-blue-500">Gallery</a>
+            </li>
+
+            <li>
+                <a href="index.html#speakers" class="transition duration-300 hover:text-blue-500">Speakers</a>
+            </li>
+
+            <li>
+                <a href="blog.html" class="transition duration-300 hover:text-blue-500">Blog</a>
+            </li>
+
+            <li>
+                <a href="index.html#contact" class="transition duration-300 hover:text-blue-500">Contact</a>
+            </li>
+        </ul>
+
+        <a href="#" class="hidden rounded-full bg-yellow-400 px-8 py-3 font-semibold text-black transition duration-300 hover:scale-105 md:inline-flex">Register</a>
+
+        <button id="menuBtn" class="text-3xl text-white md:hidden" aria-label="Open Menu" aria-expanded="false" aria-controls="mobileMenu">
+            <i id="menuIcon" class="fa-solid fa-bars"></i>
+        </button>
+    </nav>
+
+    <div id="mobileMenu" class="hidden border-t border-gray-800 bg-black text-white md:hidden">
+
+        <a href="index.html" class="block px-6 py-4 hover:bg-gray-900">Home</a>
+
+        <a href="index.html#about" class="block px-6 py-4 hover:bg-gray-900">About</a>
+
+        <a href="index.html#gallery" class="block px-6 py-4 hover:bg-gray-900">Gallery</a>
+
+        <a href="index.html#speakers" class="block px-6 py-4 hover:bg-gray-900">Speakers</a>
+
+        <a href="blog.html" class="block px-6 py-4 hover:bg-gray-900">Blog</a>
+
+        <a href="index.html#contact" class="block px-6 py-4 hover:bg-gray-900">Contact</a>
+
+        <div class="p-6">
+            <a href="#" class="flex justify-center rounded-full bg-yellow-400 px-8 py-3 font-semibold text-black">Register</a>
+        </div>
+
+    </div>
+</header>
+
+    <div class="text-center py-8">
+        <h1 class="text-2xl font-bold">Our Blog</h1>
+        <p id="status" class="mt-2 text-sm">Loading posts...</p>
+    </div>
+
+    <div id="postsContainer" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto px-6 pb-10"></div>
+
+    <footer id="contact" class="bg-[#070B1B] py-16">
+
+    <div class="mx-auto max-w-7xl px-6">
+
+        <div class="grid items-start gap-12 text-center lg:grid-cols-3 lg:text-left">
+
+            <div class="flex justify-center lg:justify-start">
+
+                <div class="flex items-center gap-4">
+
+                    <img src="/public/Group_25-removebg-preview 1.png" alt="Tech Urban Logo" class="w-16 sm:w-20">
+
+                    <div>
+
+                        <h2 class="text-3xl font-extrabold text-white sm:text-4xl lg:text-5xl">tech urban</h2>
+
+                        <p class="text-sm font-semibold text-[#ECA922]">Connect. Innovate. Grow.</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="flex h-full items-center justify-center lg:items-end">
+
+                <p class="text-sm text-gray-300">&copy; 2023 Tech Urban Conference. All rights reserved.</p>
+
+            </div>
+
+            <div class="flex flex-col items-center lg:items-end">
+
+                <div class="grid grid-cols-2 gap-x-10 gap-y-5 text-base text-white sm:gap-x-20 sm:text-lg">
+
+                    <a href="index.html" class="transition hover:text-[#ECA922]">Home</a>
+
+                    <a href="index.html#contact" class="transition hover:text-[#ECA922]">Contact us</a>
+
+                    <a href="index.html#gallery" class="transition hover:text-[#ECA922]">Gallery</a>
+
+                    <a href="blog.html" class="transition hover:text-[#ECA922]">Blog</a>
+
+                </div>
+
+                <div class="mt-12 flex gap-8 text-xl text-white sm:text-2xl">
+
+                    <a href="#">
+                        <i class="fa-brands fa-twitter"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-linkedin"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-facebook"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-discord"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-solid fa-globe"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<script>
+    const menuBtn = document.getElementById('menuBtn');
+    const menuIcon = document.getElementById('menuIcon');
+    const mobileMenu = document.getElementById('mobileMenu');
+
+    menuBtn.addEventListener('click', () => {
+        const isOpen = !mobileMenu.classList.contains('hidden');
+
+        mobileMenu.classList.toggle('hidden');
+        menuIcon.classList.toggle('fa-bars');
+        menuIcon.classList.toggle('fa-xmark');
+        menuBtn.setAttribute('aria-expanded', String(!isOpen));
+    });
+
+    mobileMenu.querySelectorAll('a').forEach((link) => {
+        link.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+            menuIcon.classList.add('fa-bars');
+            menuIcon.classList.remove('fa-xmark');
+            menuBtn.setAttribute('aria-expanded', 'false');
+        });
+    });
+</script>
+
+<script src="blog.js"></script>
+
+</body>
+</html>
